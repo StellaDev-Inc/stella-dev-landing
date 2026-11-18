@@ -1,8 +1,6 @@
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
-import Think from '@/components/Think';
-import Build from '@/components/Build';
-import Innovate from '@/components/Innovate';
+import Approach from '@/components/Approach';
 import Services from '@/components/Services';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
@@ -22,9 +20,7 @@ export default async function Home({
       <Header />
       <main>
         <Hero />
-        <Think />
-        <Build />
-        <Innovate />
+        <Approach />
         <Services />
         <Contact />
       </main>

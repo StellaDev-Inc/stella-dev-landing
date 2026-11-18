@@ -4,7 +4,6 @@ import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { locales } from '@/i18n';
-import Background from '@/components/Background';
 import "../globals.css";
 
 // 브랜드 락업의 워드마크 폰트. 400~700을 담은 가변 woff2 하나로 끝난다.
@@ -21,13 +20,13 @@ const SITE_URL = 'https://stella-dev.org';
 const ogContent = {
   ko: {
     title: "스텔라데브",
-    // 검색 스니펫에 그대로 실릴 문장. 회사 정체성(AI 에이전트 플랫폼 운영사) →
-    // 플랫폼(UpServe) 순으로, 잘려도 앞부분만으로 회사가 설명되게 둔다.
-    description: "스텔라데브는 AI 에이전트 플랫폼 운영사입니다. 온톨로지로 업무 구조를 정의하고 그 위에서 에이전트가 반복 업무를 처리하는 플랫폼 UpServe를 만들고 운영합니다.",
+    description: "주식회사 스텔라데브는 고객이 직접 처리해 온 반복 업무를 AI 에이전트로 자동화합니다. 고객의 일에 맞는 AI 에이전트 생태계를 구축해 사람은 더 가치 있는 일에 집중하고, 고객과 성장의 결실을 나누고자 합니다.",
+    productDescription: "UpServe는 개인과 기업이 필요한 업무를 에이전트에 맡기는 플랫폼입니다. 기업은 온톨로지로 업무 데이터를 연결해 비즈니스 인사이트와 매출 기회를 찾습니다.",
   },
   en: {
     title: "StellaDev",
-    description: "StellaDev is an AI agent platform company. We build and operate UpServe, where agents grounded in an ontology of your business handle everyday repetitive work.",
+    description: "StellaDev builds AI agent ecosystems around the way its customers work. We automate repetitive tasks so people can focus on work that needs their judgment and creativity, and share in the growth that follows.",
+    productDescription: "UpServe helps individuals and enterprises delegate work to AI agents. Its enterprise ontology connects business data to surface insights and sales opportunities.",
   },
 };
 
@@ -118,10 +117,7 @@ export default async function LocaleLayout({
         operatingSystem: 'Web, iOS, Android',
         url: 'https://upserve.app',
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-        description:
-          locale === 'ko'
-            ? '온톨로지 기반 에이전트 플랫폼입니다. 견적 처리, 서류 검수, 메일 업무 처리, ERP 데이터 정리 같은 반복 사무 업무를 업무 구조를 이해한 에이전트가 맥락에 맞게 처리합니다.'
-            : 'An ontology-driven agent platform. Repetitive office work such as quote processing, document review, email handling, and ERP data cleanup is handled by agents that understand how the business is structured.',
+        description: content.productDescription,
       },
     },
   };
@@ -136,7 +132,7 @@ export default async function LocaleLayout({
   };
 
   return (
-    <html lang={locale}>
+    <html lang={locale} data-scroll-behavior="smooth">
       <head>
         {/* 본문 폰트는 CSS @import 가 아니라 여기서 링크한다. @import 는 앱 CSS 를
             받은 뒤에야 요청이 나가는 직렬 체인이라 첫 렌더가 그만큼 밀린다. */}
@@ -155,7 +151,6 @@ export default async function LocaleLayout({
           }}
         />
         <NextIntlClientProvider messages={messages}>
-          <Background />
           {children}
         </NextIntlClientProvider>
       </body>

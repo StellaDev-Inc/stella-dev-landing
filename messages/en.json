@@ -1,98 +1,255 @@
 {
   "Header": {
-    "think": "Think",
-    "build": "Build",
-    "innovate": "Innovate",
-    "services": "Platform",
+    "vision": "Company",
+    "services": "Our platform",
     "contact": "Contact",
-    "startFree": "Start Free"
+    "menu": "Navigation"
   },
   "Hero": {
-    "title": "Think, Build, Innovate",
-    "subtitle": "AI Agent Platform Company",
-    "description": "StellaDev builds and operates UpServe, an AI agent platform.\nAgents that understand how your business works take on repetitive office work, so your people can focus on what matters.",
-    "startFree": "Start Free",
-    "explorePlatform": "Explore UpServe"
+    "title": "Give people time\nfor work that matters.",
+    "intro": "StellaDev finds the work people have to repeat and puts AI agents on it.\nThat leaves more time for judgment and creativity.",
+    "explore": "Our story",
+    "contents": "Explore StellaDev",
+    "platform": "Our platform"
   },
-  "Services": {
-    "title": "Our Platform",
-    "description": "A platform where agents work on top of an ontology of your business.\nThis is UpServe, built and operated by StellaDev.",
-    "featured": "AI Agent Platform",
-    "upserve": {
-      "title": "UpServe",
-      "tagline": "Agents that know your work, doing it for you",
-      "description": "An ontology-driven agent platform.\nRepetitive office work — quote processing, document review, email handling, ERP data cleanup — is handled by agents that understand how your business is structured.",
-      "features": [
-        {
-          "title": "Grounded in an ontology",
-          "description": "UpServe first defines the concepts and relationships your work runs on — quotes, accounts, documents. Agents act with that context, so the results hold up."
+  "Approach": {
+    "label": "Our perspective",
+    "title": "Designing for AI starts\nwith understanding a\ncustomer’s day.",
+    "design": "Two teams can do the same job in entirely different ways. We first look at where people spend their time. Then we draw on our understanding of AI to build an ecosystem of agents and tools that work efficiently together.",
+    "growth": "We help customers put AI to work in their day-to-day operations. Our goal is to turn time saved into new products, better service and new opportunities, and to share in the growth that follows."
+  },
+  "Work": {
+    "platform": "Our platform",
+    "intro": "We built UpServe so individuals and enterprises can put AI agents to work on the tasks that matter to them.",
+    "paths": "Explore use cases",
+    "personal": {
+      "label": "Individuals",
+      "title": "Hand off your everyday work",
+      "intro": "Make a film, introduce a new product or compare two weeks of sales. Tell UpServe how you work and what you want back.",
+      "action": "Start my first task",
+      "cards": {
+        "video-edit": {
+          "title": "Busan Harbor\nin the 1980s",
+          "caption": "“Let’s make a historically grounded introduction to Busan Harbor in the 1980s.”",
+          "short": "Video editing",
+          "steps": [
+            {
+              "label": "Generate clips",
+              "detail": "Reconstruct the quay, cargo lift and departure in three four-second shots. Jaseongdae opened in 1978 and was completed in 1982."
+            },
+            {
+              "label": "Trim the cut",
+              "detail": "“Trim the opening shot to three seconds.” The quay shot shortens and the cargo lift begins a beat earlier."
+            },
+            {
+              "label": "Final cut",
+              "detail": "Play the three cuts as an eleven-second black-and-white reconstruction."
+            }
+          ]
         },
-        {
-          "title": "Approval before action",
-          "description": "Hard-to-undo actions like payments or public posting always wait for your approval."
+        "brand-inbox": {
+          "title": "A new bun,\nthen the first question",
+          "caption": "“Introduce today’s fig cream bun. When customers ask, let them know when they can buy one.”",
+          "alt": "A branded product photograph in a social feed beside a direct message thread.",
+          "short": "Brand inbox",
+          "steps": [
+            {
+              "label": "Publish",
+              "detail": "Use the product photo and the bakery’s voice to write and publish the announcement."
+            },
+            {
+              "label": "Reply",
+              "detail": "Reply to purchase questions using the shop’s own guidance."
+            }
+          ]
         },
-        {
-          "title": "Autonomous scheduling",
-          "description": "A plain instruction creates a recurring schedule, and results arrive as push notifications."
+        "blog-publishing": {
+          "title": "A reader’s question\nbecomes a blog post",
+          "caption": "“Write about storing coffee beans after opening, for people who brew at home.”",
+          "alt": "Idea notes, a marked-up manuscript and a blog layout on an editorial desk.",
+          "short": "Blog publishing",
+          "steps": [
+            {
+              "label": "Topic",
+              "detail": "Identify the questions a home brewer would ask and outline the article."
+            },
+            {
+              "label": "Publish",
+              "detail": "Edit and publish the draft, with its headline and body together on the page."
+            }
+          ]
         },
-        {
-          "title": "Works with your tools",
-          "description": "Connects to 18+ tools including Ecount ERP, Slack, and GitHub."
+        "sales-report": {
+          "title": "Two weeks of sales.\nWhat changed?",
+          "caption": "“Compare these two sales sheets and show me which items changed.”",
+          "alt": "Sales receipts, a calculator and a period-by-period bar chart on a printed report.",
+          "short": "Sales reports",
+          "steps": [
+            {
+              "label": "Sales log",
+              "detail": "Match each item across the two weeks so its sales sit on the same line."
+            },
+            {
+              "label": "Weekly report",
+              "detail": "In the example, bun sales rose from ₩800,000 to ₩960,000. The report shows the 20% increase."
+            }
+          ]
         },
-        {
-          "title": "Runs in the cloud",
-          "description": "Operates in an isolated cloud sandbox — manage it from a browser or the app, no hardware required."
-        },
-        {
-          "title": "Start free",
-          "description": "Start right away with no card required, then scale with the plan that fits."
+        "research-digest": {
+          "title": "Only what changed\nsince last week",
+          "caption": "“Check the notices each week and email me what’s new.”",
+          "alt": "A research database alongside an email digest of the findings.",
+          "short": "Research digests",
+          "steps": [
+            {
+              "label": "Previous entry",
+              "detail": "Save the source and date so the next run can check the same entry."
+            },
+            {
+              "label": "Changes",
+              "detail": "When a pending deadline is announced, the email carries the update and its source."
+            }
+          ]
         }
+      }
+    },
+    "enterprise": {
+      "label": "Enterprise",
+      "title": "Hand off your company’s work",
+      "intro": "Every company has its own documents and review process. StellaDev works with your team to build and operate workflows around the systems you already use.",
+      "action": "Discuss our workflow",
+      "cards": {
+        "erp-quotation": {
+          "title": "From an incoming fax\nto an outgoing quote",
+          "caption": "Follow line seven of the sample fax from Yeoul Marine Supply, down to the handwritten unit price.",
+          "short": "ERP quotation",
+          "steps": [
+            {
+              "label": "Receive fax",
+              "detail": "Read purchasing request YL-261021-032 from the fax."
+            },
+            {
+              "label": "Read line 7",
+              "detail": "Line seven asks for ten rolls of green sealing tape."
+            },
+            {
+              "label": "Match in ERP",
+              "detail": "Look up item 472015 in the ERP and match its 50 mm × 10 m specification."
+            },
+            {
+              "label": "Return quote",
+              "detail": "Ten rolls at ₩1,800 each make a line total of ₩18,000 on the outgoing quote."
+            }
+          ]
+        },
+        "supplier-quotes": {
+          "title": "When the price\nisn’t in the ERP",
+          "caption": "The purchasing team asks suppliers for a price and a lead time, then compares their answers for the same item.",
+          "alt": "A buyer compares two supplier quotations and moves the selected sheet to a purchase-order tray.",
+          "short": "Purchasing",
+          "steps": [
+            {
+              "label": "Request pricing",
+              "detail": "Request a quote and keep track of which suppliers still need to reply."
+            },
+            {
+              "label": "Compare replies",
+              "detail": "Use the replies to quote the customer. Order from the supplier once the customer places an order."
+            }
+          ]
+        },
+        "ontology-insight": {
+          "title": "Three inquiries,\nstill no order",
+          "caption": "Sales can trace which quoted item a returning customer has yet to order.",
+          "alt": "An illustrative record map linking inquiries, items and quotes to a missing order and a follow-up opportunity.",
+          "short": "Sales analysis",
+          "steps": [
+            {
+              "label": "Account records",
+              "detail": "Link the account, items, quotes and orders to read their shared history."
+            },
+            {
+              "label": "Follow-up",
+              "detail": "Identify the account and item so a salesperson can prepare a specific follow-up."
+            }
+          ]
+        },
+        "plc-quality": {
+          "title": "Same part,\ndifferent finish",
+          "caption": "A quality engineer looks at the machine conditions and inspection results for the lot where defects increased.",
+          "alt": "Two metal parts with different surface finishes under inspection, with operating trends in the background.",
+          "short": "Manufacturing quality",
+          "steps": [
+            {
+              "label": "Match lots",
+              "detail": "Align PLC temperature readings and surface inspections by production lot."
+            },
+            {
+              "label": "Investigate",
+              "detail": "Check the suspect interval, adjust the process and compare the next lot’s inspection results."
+            }
+          ]
+        }
+      }
+    },
+    "index": "{audience} case index",
+    "stages": "Stages for {title}",
+    "examples": {
+      "brand-inbox": [
+        "Sample post · Fresh fig cream buns today",
+        "Comment reply · Yes, they are in the shop today."
+      ],
+      "blog-publishing": [
+        "Story idea · How should I store coffee beans?",
+        "Published · Storing coffee beans after opening"
+      ],
+      "sales-report": [
+        "Bun sales · ₩800,000 last week / ₩960,000 this week",
+        "Weekly report · Bun sales rose 20%"
+      ],
+      "research-digest": [
+        "Last week · Application deadline pending",
+        "This week’s email · Application deadline announced"
+      ],
+      "supplier-quotes": [
+        "Purchasing log · Pricing requested from two suppliers",
+        "Sample lead times · Supplier A 3 days / Supplier B 5 days"
+      ],
+      "ontology-insight": [
+        "Sample account · 3 quote requests / 0 orders",
+        "Sales review · An account to follow up with"
+      ],
+      "plc-quality": [
+        "Illustrative comparison · Operating temperature in lots A and B",
+        "Review · Surface defects during the temperature change"
       ]
     },
-    "startFree": "Start Free",
-    "pricing": "Pricing",
-    "docs": "Docs",
-    "availableOn": "Available on Web, iOS, and Android"
+    "art": {
+      "video-edit": "Three scenes of Busan Harbor on a film strip between a reel and a splicer",
+      "brand-inbox": "A fig-bun carton proof and printing brayer",
+      "blog-publishing": "Metal type and marked-up galley proofs",
+      "sales-report": "A mechanical calculator and sales tape",
+      "research-digest": "A magnifier and research index cards",
+      "erp-quotation": "Original Yeoul fax, green tape, ERP record and outgoing quotation",
+      "supplier-quotes": "A purchase stamp and two supplier slips",
+      "ontology-insight": "A model of account relationships and linked inventory tags",
+      "plc-quality": "A metal impeller cutaway and an inspection lens"
+    },
+    "faxOriginal": "Original fax",
+    "quoteResult": "Outgoing quote",
+    "seeEdit": "Watch the editor",
+    "seeCut": "Play final film",
+    "close": "Close",
+    "historySource": "Source · Busan Regional Office of Oceans and Fisheries"
   },
-  "Think": {
-    "title": "Think",
-    "subtitle": "Understands Your Work",
-    "description": "UpServe models your work as an ontology.\nThe concepts and relationships your work runs on — quotes, accounts, documents — become structure, so agents decide with context.",
-    "features": [
-      "Ontology-based work model",
-      "Context from concepts and relationships",
-      "Plain-language instructions",
-      "Structured business data"
-    ]
-  },
-  "Build": {
-    "title": "Build",
-    "subtitle": "Works Inside Your Tools",
-    "description": "Agents in UpServe work directly in the tools you already use.\nThey connect to 18+ tools including Ecount ERP, Slack, and GitHub, and run in an isolated cloud sandbox.",
-    "features": [
-      "18+ tool integrations",
-      "Isolated cloud sandbox",
-      "Approval before action",
-      "Schedules from plain language"
-    ]
-  },
-  "Innovate": {
-    "title": "Innovate",
-    "subtitle": "Runs on Its Own",
-    "description": "Once you hand work to UpServe, it keeps running.\nAgents execute on schedule, report results by push notification, and can be managed from the web or the iOS and Android apps.",
-    "features": [
-      "Autonomous scheduled runs",
-      "Results via push notification",
-      "Web, iOS, and Android apps",
-      "Free to start, no card required"
-    ]
+  "Contact": {
+    "label": "Contact StellaDev",
+    "title": "Let’s talk about\nworking together.",
+    "intro": "Tell us about a workflow you want to automate or a partnership you have in mind.",
+    "consult": "Enterprise inquiries"
   },
   "Footer": {
-    "companyName": "StellaDev",
-    "mission": "AI agents that understand your work,\nso people can focus on what matters.",
-    "email": "Inquiry:",
     "services": "Platform",
-    "upserveFooter": "UpServe - Ontology-driven agent platform",
     "copyright": "All rights reserved.",
     "legalName": "StellaDev",
     "ceo": "CEO: Ha Yong Wook",
@@ -102,26 +259,48 @@
     "upservePricing": "Pricing",
     "upserveDocs": "Docs"
   },
-  "Contact": {
-    "title": "Contact Us",
-    "description": "Questions about using UpServe, pricing, or partnerships? Reach out anytime.",
-    "info": {
-      "title": "Contact Information",
-      "email": "Email",
-      "responseTime": "Response Time",
-      "responseTimeValue": "Within 24 hours",
-      "docs": "Docs",
-      "docsValue": "User guides and integration setup"
-    },
-    "startCard": {
-      "title": "Get started today",
-      "description": "Start using UpServe for free — no card required.",
-      "button": "Start Free",
-      "emailLink": "Email us instead"
-    }
-  },
   "LanguageSelector": {
     "english": "English",
     "korean": "한국어"
+  },
+  "WorkflowPlate": {
+    "film": {
+      "scenes": [
+        "The quay",
+        "Cargo lift",
+        "Departure"
+      ],
+      "playScene": "Play the {name} clip",
+      "editor": "Screen recording of the first cut being trimmed in the UpServe editor",
+      "playFinal": "Play final film",
+      "openFile": "Open video file",
+      "captions": [
+        "Reconstructed scenes",
+        "UpServe video editor",
+        "Busan Harbor in the 1980s · Reconstruction"
+      ],
+      "capture": "Demo edit with reconstructed clips",
+      "format": "16:9 · MP4"
+    },
+    "quote": {
+      "steps": [
+        "Read the RFQ",
+        "Match in ERP",
+        "Return the quote"
+      ],
+      "stepLabel": "Quotation workflow stages",
+      "source": "Request for quotation · Line 7",
+      "open": "View original",
+      "match": "ERP item match",
+      "reply": "Outgoing quote",
+      "tape": "Green sealing tape",
+      "codeLabel": "Item code",
+      "specLabel": "Specification",
+      "qtyLabel": "Quantity",
+      "quantity": "10 rolls",
+      "description": "Line 7 of the Yeoul sample RFQ identifies green sealing tape, code 472015. The same specification of 50 mm × 10 m and quantity of 10 rolls carry through the ERP match into the outgoing quote.",
+      "extension": "Quoted unit price × quantity",
+      "openQuote": "View sample quote"
+    }
   }
 }
