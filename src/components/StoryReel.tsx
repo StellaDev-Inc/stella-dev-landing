@@ -123,6 +123,11 @@ export default function StoryReel({audience}: {audience:Audience}) {
     },{rootMargin:'-20% 0px -35% 0px'});
     pages.forEach(p=>pagesIO.observe(p));
     measure();hash();
+    // Measuring the preceding reel can move a fragment after the browser's initial scroll.
+    const initialTarget = document.querySelector<HTMLElement>(':target');
+    if (initialTarget && masthead.closest('article')?.contains(initialTarget) && !runway.contains(initialTarget)) {
+      initialTarget.scrollIntoView({behavior:'instant'});
+    }
     const headerSize=new ResizeObserver(measure);
     headerSize.observe(masthead);
     let mounted=true;

@@ -20,7 +20,7 @@
   },
   "Work": {
     "platform": "Our platform",
-    "intro": "We built UpServe so individuals and enterprises can put AI agents to work on the tasks that matter to them.",
+    "intro": "One platform powers personal AI agents and industry-specific business portals.",
     "paths": "Explore use cases",
     "personal": {
       "label": "Individuals",
@@ -241,6 +241,50 @@
     "seeCut": "Play final film",
     "close": "Close",
     "historySource": "Source · Busan Regional Office of Oceans and Fisheries"
+  },
+  "PlatformOverview": {
+    "platform": "The shared UpServe platform",
+    "capabilities": [
+      {"name": "Document reader", "description": "Traces extracted values to their source."},
+      {"name": "Auto Ontology", "description": "Links records to each other and to business rules."},
+      {"name": "AI agent engine", "description": "Runs tools and delivers the results."}
+    ],
+    "personalTitle": "Personal tasks",
+    "personalLink": "Personal examples",
+    "personalIntro": "Ask your team about last week’s sales and read the report on your phone.",
+    "webAlt": "The UpServe team workspace showing the sales analyst’s reply beside the completed task",
+    "mobileAlt": "The weekly sales report, its attachment and a follow-up request in the mobile app",
+    "openWeb": "Enlarge the weekly sales team’s web screen",
+    "openMobile": "Enlarge the weekly sales team’s mobile screen",
+    "teamCaption": "Weekly sales report · Example web and mobile app screens",
+    "enterpriseTitle": "Portals by industry",
+    "enterpriseLink": "Business examples",
+    "enterpriseIntro": "Each portal reflects the documents and review rules a company uses.",
+    "portals": [
+      {
+        "industry": "Manufacturer", "task": "Compare supplier quotes",
+        "columns": ["Supplier", "Unit price", "Lead time"],
+        "rows": [["A", "₩1,200", "7 days"], ["B", "₩1,100", "12 days"]]
+      },
+      {
+        "industry": "Ship provisioner", "task": "Prepare a customer quote",
+        "columns": ["Item", "Quantity", "Amount"],
+        "rows": [["Beef brisket", "10 kg", "$94.00"]]
+      },
+      {
+        "industry": "Hotel operator", "task": "Check bookings against the ledger",
+        "columns": ["Booking", "Ledger check"],
+        "rows": [["Standard room", "Rates match"], ["Family room", "Review difference"]]
+      }
+    ],
+    "note": "Example company portals with sample prices.",
+    "expand": "How can other departments use the same company data?",
+    "reuse": "Once a company links accounts to items and records its prices and review rules, other departments can use those same records.",
+    "departments": [
+      {"name": "Sales", "description": "Apply account-specific prices to prepare quotes in the customer’s format."},
+      {"name": "Purchasing", "description": "Compare suppliers’ unit prices and lead times for the same item."},
+      {"name": "Management", "description": "Match quotes to orders and report sales by account."}
+    ]
   },
   "Contact": {
     "label": "Contact StellaDev",

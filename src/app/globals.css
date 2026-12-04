@@ -259,7 +259,8 @@ canvas[data-ready] + .orbit-fallback { display:none; }
   .approach { padding:68px 0; }
   .approach h2 { font-size:clamp(2rem,6vw,3rem); }
   .approach-notes { gap:14px; }
-  .platform-mast-inner { align-items:flex-start; flex-direction:column; gap:22px; }
+  .platform-mast { padding-block:clamp(32px,6vw,54px); }
+  .platform-mast-inner { align-items:flex-start; flex-direction:column; gap:16px; }
   .platform-note { max-width:36em; }
   .workflow-heading { gap:14px; }
 }
