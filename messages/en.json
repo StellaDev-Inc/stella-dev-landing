@@ -14,7 +14,7 @@
   },
   "PolsonStory": {
     "label": "A software development tool by StellaDev",
-    "intro": "We develop Polson, use it to build UpServe, and offer the same service to other teams. We start with the screens we plan to ship, verify how the data changes in each user scenario, and use the verified behavior as the reference for delivery.",
+    "intro": "Polson is a product design and validation tool for AI-driven development. Teams of any size can lay out the screens they plan to ship, verify how data changes in each user scenario, and use those findings to guide implementation. At StellaDev, we use Polson to build UpServe.",
     "serviceLinks": "Explore our services",
     "polsonLink": "Open Polson",
     "upserveLink": "Explore UpServe",
