@@ -1,4 +1,7 @@
 node_modules
+public/demos/upserve
+.local-preview-history
+.local-preview-authoring
 .next
 .git
 *.log

@@ -1,7 +1,7 @@
 {
   "Header": {
     "vision": "회사 소개",
-    "services": "우리의 플랫폼",
+    "services": "서비스",
     "contact": "문의",
     "menu": "탐색 메뉴"
   },
@@ -10,7 +10,28 @@
     "intro": "스텔라데브는 사람이 되풀이해 온 일을 찾아 AI 에이전트에 맡깁니다.\n사람이 중요한 결정과 새로운 시도에 더 많은 시간을 쓸 수 있게 합니다.",
     "explore": "회사 이야기",
     "contents": "소개 바로가기",
-    "platform": "플랫폼 살펴보기"
+    "platform": "서비스 살펴보기"
+  },
+  "PolsonStory": {
+    "label": "스텔라데브의 소프트웨어 개발 도구",
+    "intro": "스텔라데브는 Polson을 개발해 UpServe를 만드는 데 쓰고, 외부 개발팀에도 같은 서비스를 제공합니다. 배포할 화면을 먼저 구성하고, 사용자 시나리오를 따라 데이터가 어떻게 바뀌는지 검증한 뒤 납품할 제품에 반영합니다.",
+    "serviceLinks": "서비스 바로가기",
+    "polsonLink": "Polson 서비스 열기",
+    "upserveLink": "UpServe 살펴보기",
+    "caseLabel": "사내 적용 사례 · UpServe",
+    "caseTitle": "신메뉴 홍보 영상을 만드는 UpServe 영상 작업실",
+    "canvas": {
+      "project": "UpServe · 영상 생성 캔버스",
+      "hint": "봄 딸기 크림빵을 소개하는 20초 세로 영상의 제작 과정입니다. Polson에서 대본과 세 장면을 살펴보고, 생성 방식을 고른 뒤 장면 상태가 어떻게 바뀌는지 확인해 보세요. 생성 과정은 예시 데이터로 재생됩니다.",
+      "frameTitle": "Polson 개발 캔버스 · UpServe 영상 작업실",
+      "open": "새 창에서 크게 보기",
+      "bookmarks": "영상 생성 시나리오 바로가기",
+      "script": "대본·장면 캔버스",
+      "generate": "장면 만들기",
+      "progress": "생성 진행",
+      "source": "영상 작업실의 공개용 Polson 연결 예시 보기",
+      "review": "식별자와 파일 이름은 공개용 가명입니다. 체험에서 남긴 메모와 시나리오 승인은 이 브라우저 탭에만 저장됩니다."
+    }
   },
   "Approach": {
     "label": "우리의 관점",
@@ -293,7 +314,7 @@
     "consult": "기업 업무 상담"
   },
   "Footer": {
-    "services": "플랫폼",
+    "services": "서비스",
     "copyright": "All rights reserved.",
     "legalName": "주식회사 스텔라데브",
     "ceo": "대표: 하용욱",

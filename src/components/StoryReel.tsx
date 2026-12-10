@@ -123,10 +123,15 @@ export default function StoryReel({audience}: {audience:Audience}) {
     },{rootMargin:'-20% 0px -35% 0px'});
     pages.forEach(p=>pagesIO.observe(p));
     measure();hash();
-    // Measuring the preceding reel can move a fragment after the browser's initial scroll.
+    // Pinning changes the height above downstream fragments after the browser's initial scroll.
     const initialTarget = document.querySelector<HTMLElement>(':target');
-    if (initialTarget && masthead.closest('article')?.contains(initialTarget) && !runway.contains(initialTarget)) {
-      initialTarget.scrollIntoView({behavior:'instant'});
+    let alignFrame = 0;
+    if (initialTarget && !initialTarget.closest('.edition-run') &&
+        (masthead.closest('article')?.contains(initialTarget) ||
+         (runway.compareDocumentPosition(initialTarget) & Node.DOCUMENT_POSITION_FOLLOWING))) {
+      alignFrame = requestAnimationFrame(() => {
+        if (initialTarget.matches(':target')) initialTarget.scrollIntoView({behavior:'instant'});
+      });
     }
     const headerSize=new ResizeObserver(measure);
     headerSize.observe(masthead);
@@ -137,7 +142,7 @@ export default function StoryReel({audience}: {audience:Audience}) {
     window.addEventListener('hashchange',hash);
     motion.addEventListener('change',measure);
     return ()=>{
-      mounted=false;headerSize.disconnect();io.disconnect();pagesIO.disconnect();cancelAnimationFrame(frame);
+      mounted=false;headerSize.disconnect();io.disconnect();pagesIO.disconnect();cancelAnimationFrame(frame);cancelAnimationFrame(alignFrame);
       window.removeEventListener('scroll',schedule);window.removeEventListener('resize',measure);
       window.removeEventListener('hashchange',hash);motion.removeEventListener('change',measure);
     };

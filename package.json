@@ -3,7 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "verify:upserve-demo": "node scripts/prepare-upserve-demo.mjs",
+    "predev": "node scripts/prepare-upserve-demo.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/prepare-upserve-demo.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"

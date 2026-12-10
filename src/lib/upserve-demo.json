@@ -1,0 +1,20 @@
+{
+  "scenario": "SC-47-2",
+  "bookmarks": [
+    {
+      "id": "L-47-4",
+      "step": 4
+    },
+    {
+      "id": "L-47-3",
+      "step": 7
+    },
+    {
+      "id": "L-47-1",
+      "step": 8
+    }
+  ],
+  "file": "studio/LilacRoom.jsx",
+  "binding": "export default {\n  screen: \"S-47-4\",\n  component: VideoCanvas,\n  data: {\n    \"canvas\": \"D-47-8\",\n    \"storyboard\": \"D-47-9\",\n    \"estimate\": \"D-47-7\",\n    \"style\": \"D-47-16\",\n    \"renders\": \"D-47-11\",\n    \"chat\": \"D-47-4\",\n    \"team\": \"D-47-5\",\n    \"guest\": \"D-47-1\"\n  },\n};",
+  "bundle": "978eb12260e8fa8e"
+}

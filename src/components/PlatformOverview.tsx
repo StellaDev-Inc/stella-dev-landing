@@ -23,7 +23,7 @@ export default function PlatformOverview() {
   const departments: Description[] = t.raw('departments');
 
   return (
-    <section id="services" aria-labelledby="work-title" className="platform-mast">
+    <section id="upserve" aria-labelledby="work-title" className="platform-mast">
       <div className="shell platform-mast-inner">
         <div>
           <p className="section-label">{work('platform')}</p>

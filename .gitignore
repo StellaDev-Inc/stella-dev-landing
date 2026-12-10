@@ -16,6 +16,9 @@
 # next.js
 /.next/
 /out/
+/public/demos/upserve/
+/.local-preview-history/
+/.local-preview-authoring/
 
 # production
 /build

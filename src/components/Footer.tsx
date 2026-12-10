@@ -6,7 +6,7 @@ export default function Footer() {
   const t=useTranslations('Footer');
   const locale=useLocale();
   const links=[
-    [UPSERVE_URL,'UpServe'],[UPSERVE_SIGNUP_URL,t('upserveStart')],[UPSERVE_PRICING_URL,t('upservePricing')],
+    ['https://pols-on.app/','Polson'],[UPSERVE_URL,'UpServe'],[UPSERVE_SIGNUP_URL,t('upserveStart')],[UPSERVE_PRICING_URL,t('upservePricing')],
     [upserveDocsUrl(locale),t('upserveDocs')],[UPSERVE_APP_STORE_URL,'App Store'],[UPSERVE_PLAY_STORE_URL,'Google Play']
   ];
   return <footer className="site-footer">

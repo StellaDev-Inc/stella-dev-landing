@@ -1,7 +1,7 @@
 {
   "Header": {
     "vision": "Company",
-    "services": "Our platform",
+    "services": "Services",
     "contact": "Contact",
     "menu": "Navigation"
   },
@@ -10,7 +10,28 @@
     "intro": "StellaDev finds the work people have to repeat and puts AI agents on it.\nThat leaves more time for judgment and creativity.",
     "explore": "Our story",
     "contents": "Explore StellaDev",
-    "platform": "Our platform"
+    "platform": "Explore our services"
+  },
+  "PolsonStory": {
+    "label": "A software development tool by StellaDev",
+    "intro": "We develop Polson, use it to build UpServe, and offer the same service to other teams. We start with the screens we plan to ship, verify how the data changes in each user scenario, and use the verified behavior as the reference for delivery.",
+    "serviceLinks": "Explore our services",
+    "polsonLink": "Open Polson",
+    "upserveLink": "Explore UpServe",
+    "caseLabel": "How we use Polson in-house · UpServe",
+    "caseTitle": "Inside UpServe’s video studio for a bakery launch",
+    "canvas": {
+      "project": "UpServe · Video generation canvas",
+      "hint": "Explore a 20-second vertical video for a bakery’s new strawberry cream bun. Follow the script and its three scenes, the generation options, and the in-progress data in Polson. This replay uses sample data and a Korean product UI.",
+      "frameTitle": "Polson development canvas · UpServe video studio",
+      "open": "Open in a new tab",
+      "bookmarks": "Jump to a video generation step",
+      "script": "Script and scenes",
+      "generate": "Generate scenes",
+      "progress": "Generation progress",
+      "source": "View the video studio’s public Polson binding",
+      "review": "Identifiers and file names use demo aliases. Memos and scenario approvals are saved only in this browser tab."
+    }
   },
   "Approach": {
     "label": "Our perspective",
@@ -293,7 +314,7 @@
     "consult": "Enterprise inquiries"
   },
   "Footer": {
-    "services": "Platform",
+    "services": "Services",
     "copyright": "All rights reserved.",
     "legalName": "StellaDev",
     "ceo": "CEO: Ha Yong Wook",

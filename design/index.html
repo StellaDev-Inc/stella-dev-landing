@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>스텔라데브 랜딩페이지 디자인 토큰</title>
+  <link rel="stylesheet" href="./tokens.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--st-surface-paper); color: var(--st-text-on-paper); font: 1rem/1.6 var(--st-font-body); word-break: keep-all; overflow-wrap: break-word; }
+    main, header, footer { width: min(88%, 76rem); margin-inline: auto; }
+    header, footer { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .75rem; padding-block: 1.25rem; }
+    header, main section { border-bottom: 1px solid var(--st-line-paper); }
+    .wordmark { font: var(--st-wordmark-weight-stella) var(--st-wordmark-size)/1 var(--st-font-wordmark); letter-spacing: var(--st-wordmark-tracking); }
+    .wordmark b { font-weight: var(--st-wordmark-weight-dev); }
+    a { color: inherit; text-underline-offset: .25em; }
+    :focus-visible { outline: var(--st-focus-outline); outline-offset: var(--st-focus-offset); }
+    h1, h2, h3, p, figure, pre { margin: 0; }
+    h1 { font: var(--st-type-approach); letter-spacing: var(--st-track-approach); margin-bottom: .5em; }
+    h2 { margin-bottom: 1.25rem; font-size: clamp(1.5rem, 3vw, 2.3rem); line-height: 1.2; letter-spacing: -.045em; }
+    h3 { font-size: 1.05rem; }
+    .intro { padding: clamp(2.5rem, 6vw, 6rem) 0 2rem; }
+    .intro p, .note { max-width: 66ch; color: var(--st-text-approach); }
+    section { padding-block: clamp(2rem, 4.5vw, 4.5rem); }
+    code, pre, .hex { font-family: var(--st-font-number); }
+    code, .hex { font-size: .87em; overflow-wrap: anywhere; }
+    .surfaces { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); margin: 0 0 1.25rem; padding: 0; list-style: none; }
+    .surfaces li { display: grid; align-content: end; gap: .25rem; min-height: 8rem; background: var(--swatch); color: var(--st-text-on-paper); border: 1px solid var(--st-line-paper); padding: .85rem; }
+    .surfaces .dark { color: var(--st-text-on-dark); }
+    .label { font: var(--st-type-label); letter-spacing: var(--st-track-label); }
+    .colors { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14.5rem), 1fr)); gap: .75rem 1.5rem; margin: 1.25rem 0; }
+    .colors div { display: grid; grid-template-columns: 1.6rem 1fr; gap: .5rem; align-items: center; }
+    .colors i { background: var(--swatch); width: 1.6rem; height: 1.6rem; border: 1px solid var(--st-line-paper); }
+    .examples { display: grid; grid-template-columns: 1.6fr 1fr; margin-bottom: 1.5rem; }
+    .examples figure { min-width: 0; padding: clamp(1.25rem, 3vw, 3rem); display: grid; align-content: center; gap: 1rem; }
+    .examples .opening { padding-inline: 1rem; background: var(--st-surface-hero); color: var(--st-text-hero); text-align: center; }
+    .opening blockquote { font: var(--st-type-hero); letter-spacing: var(--st-track-hero); }
+    .case { background: var(--st-surface-personal); border: 1px solid var(--st-line-edition); }
+    .case blockquote { font: var(--st-type-case); letter-spacing: var(--st-track-case); }
+    blockquote { margin: 0; }
+    .facts { margin: 0; }
+    .facts > div { display: grid; grid-template-columns: minmax(7.5rem, 1fr) 3fr; gap: .5rem 1.5rem; padding: .85rem 0; border-top: 1px solid var(--st-line-paper); }
+    dt { font-weight: 650; } dd { margin: 0; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 1.25rem; font-variant-numeric: tabular-nums; }
+    th, td { text-align: left; padding: .65rem .4rem; border-bottom: 1px solid var(--st-line-paper); }
+    .states { display: flex; margin: 1rem 0; }
+    .states span { flex: 1; display: grid; min-height: var(--st-step-height); align-content: center; text-align: center; border: 1px solid var(--st-step-border); font: var(--st-type-step-label); color: var(--st-step-text); }
+    .states span + span { border-left: 0; }
+    .states .hover { background: var(--st-step-hover); }
+    .states .selected { color: var(--st-step-selected-text); background: var(--st-step-selected); }
+    .states .focused { outline: var(--st-step-focus-outline); outline-offset: var(--st-step-focus-offset); }
+    pre { padding: 1rem 1.25rem; background: var(--st-surface-platform); color: var(--st-text-on-dark); white-space: pre-wrap; overflow-wrap: anywhere; }
+    footer { font-size: .85rem; } footer nav { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
+    @media (max-width: 799px) {
+      main, header, footer { width: var(--st-shell-width); }
+      .surfaces { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .surfaces li { min-height: 5.5rem; }
+      .examples { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .facts > div { grid-template-columns: 1fr; }
+      th, td { padding-inline: .15rem; font-size: .87rem; }
+      .states span { font-size: .86rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="wordmark" lang="en">Stella<b>Dev</b></span>
+    <a href="tokens.css">CSS 토큰 열기 ↗</a>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>랜딩페이지 디자인 토큰</h1>
+      <p>첫 화면에서는 거의 검은 바탕에 명조 제목을 띄우고, 업무 사례에서는 밝은 종이색 위에 글과 삽화를 나란히 놓습니다. 페이지의 위계는 색상의 수보다 명도 차이, 활자의 크기, 가는 선에서 생깁니다.</p>
+    </div>
+    <section aria-labelledby="surfaces">
+      <h2 id="surfaces">페이지를 따라 바뀌는 표면</h2>
+      <ol class="surfaces">
+        <li class="dark" style="--swatch:var(--st-surface-hero)"><strong>첫 화면</strong><span class="hex">#101010 → #070707</span></li>
+        <li style="--swatch:var(--st-surface-paper)"><strong>회사 소개</strong><span class="hex">#EEEDE8</span></li>
+        <li class="dark" style="--swatch:var(--st-surface-platform)"><strong>UpServe</strong><span class="hex">#171817</span></li>
+        <li style="--swatch:var(--st-surface-personal)"><strong>개인 사례</strong><span class="hex">#EEEDE7</span></li>
+        <li style="--swatch:var(--st-surface-enterprise)"><strong>기업 사례</strong><span class="hex">#E5E5E0</span></li>
+        <li class="dark" style="--swatch:var(--st-surface-contact)"><strong>문의</strong><span class="hex">#111210</span></li>
+      </ol>
+      <div class="colors">
+        <div><i style="--swatch:var(--st-text-on-dark)"></i><span>어두운 면의 글자 <code>#F5F4EF</code></span></div>
+        <div><i style="--swatch:var(--st-text-on-paper)"></i><span>종이 위의 글자 <code>#191A19</code></span></div>
+        <div><i style="--swatch:var(--st-logo-prism)"></i><span>사이트 로고 프리즘 <code>#AAA</code></span></div>
+        <div><i style="--swatch:var(--st-brand-indigo)"></i><span>기본 벡터 프리즘 <code>#5563D8</code></span></div>
+      </div>
+      <p class="note">헤더와 푸터의 로고는 밝은 프레임 <code>#F4F4F2</code>에 회색 프리즘을 겹칩니다. 반전 벡터와 파비콘에는 <code>#7B87FF</code>가 들어갑니다. 사례 삽화에는 회색조 필터가 적용되고, 연보라색 창과 그림자는 제품 미리보기 안에서 쓰입니다.</p>
+    </section>
+    <section aria-labelledby="type">
+      <h2 id="type">제목과 본문</h2>
+      <div class="examples">
+        <figure class="opening"><figcaption class="label">첫 화면 제목</figcaption><blockquote>사람의 시간을<br>더 가치 있는 일에.</blockquote></figure>
+        <figure class="case"><figcaption class="label">개인 사례 제목</figcaption><blockquote>1980년대 부산항을<br>한 편의 영상으로</blockquote></figure>
+      </div>
+      <dl class="facts">
+        <div><dt>첫 화면</dt><dd>한국어와 영어 모두 NanumMyeongjo 700 서브셋을 사용합니다. 데스크톱에서는 한국어의 행간이 1.15, 영어는 1.08입니다. 폭 799px 이하에서는 둘 다 1.2입니다.</dd></div>
+        <div><dt>제품과 사례</dt><dd>UpServe 제목은 산세리프 500, 행간 1, 자간 −0.09em입니다. 사례 제목은 Baskerville 계열의 세리프 500, 행간 1.14를 씁니다. Mac에서는 한글을 AppleMyungjo로 표시합니다.</dd></div>
+        <div><dt>본문</dt><dd>소스에 선언된 본문 서체는 Sora·Asta Sans입니다. <code>--font-sora</code>가 body에서 정의되어 그 상위인 루트의 <code>--font-sans</code>를 계산할 때는 값이 비어 있습니다. 이 때문에 본문은 시스템 산세리프를 상속하며, Mac에서 한글은 Apple SD Gothic Neo로 표시됐습니다.</dd></div>
+        <div><dt>워드마크</dt><dd>“Stella”의 지정 서체는 Sora 400, “Dev”는 Sora 700입니다. 두 단어는 저장소에 포함된 가변 폰트의 글리프 범위 밖에 있어 브라우저가 대체 서체 Arial로 그립니다.</dd></div>
+        <div><dt>작은 글자</dt><dd>섹션 라벨은 0.77rem, 굵기 550, 자간 +0.12em이며 영문은 대문자로 표시합니다. 단계 번호는 0.75rem 고정폭 숫자를 사용합니다.</dd></div>
+      </dl>
+    </section>
+    <section aria-labelledby="layout">
+      <h2 id="layout">여백과 반응형 규칙</h2>
+      <table>
+        <thead><tr><th scope="col">화면 폭</th><th scope="col">좌우 여백</th><th scope="col">헤더 높이</th><th scope="col">첫 제목 · 한 / 영</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">390px</th><td>19.5px</td><td>60px</td><td>39 / 39px</td></tr>
+          <tr><th scope="row">1440px</th><td>86.4px</td><td>70px</td><td>81.36 / 84.96px</td></tr>
+        </tbody>
+      </table>
+      <dl class="facts">
+        <div><dt>본문 폭</dt><dd>데스크톱의 좌우 여백은 <code>max(6vw, (100vw − 1392px) / 2)</code>입니다. 폭 799px 이하에서는 5vw를 씁니다. 회사 소개의 라벨과 본문은 1 대 2.35, 사례의 글과 그림은 0.82 대 1.18로 배치되며 모바일에서는 한 열로 쌓입니다.</dd></div>
+        <div><dt>세부 분기</dt><dd>760px 이하에서는 제품 다이어그램이 개인·기업 선택 탭으로 바뀝니다. 520px 이하에서는 회사 소개의 두 문단이 한 열이 되고 첫 제목 크기 공식도 바뀝니다. 포털 창의 세로 쌓기는 해당 컨테이너의 폭 28rem 이하에서 적용됩니다.</dd></div>
+        <div><dt>단락 사이</dt><dd>회사 소개의 위아래 여백은 <code>clamp(76px, 10vw, 170px)</code>, 모바일은 68px입니다. 문의 섹션은 <code>clamp(68px, 8vw, 130px)</code>를 씁니다.</dd></div>
+      </dl>
+    </section>
+    <section aria-labelledby="states">
+      <h2 id="states">선과 선택 상태</h2>
+      <div class="states" aria-label="사례 단계 버튼의 상태 견본"><span>기본</span><span class="hover">호버</span><span class="selected">선택</span><span class="focused">키보드 포커스</span></div>
+      <dl class="facts">
+        <div><dt>사례 단계</dt><dd>버튼은 1px 선으로 이어집니다. 선택하면 배경 <code>#282924</code>와 흰 글자의 명암비가 14.66:1입니다. 키보드 포커스는 버튼 안쪽 5px에 2px 점선으로 그립니다. 기본 높이는 최소 56px, 모바일에서는 52px입니다.</dd></div>
+        <div><dt>깊이와 모서리</dt><dd>헤더에는 12px 배경 흐림, 언어 전환 버튼에는 50px 모서리 반경이 적용됩니다. 제품 미리보기 창에는 8px 모서리 반경과 아래로 3px 내려간 그림자가 있습니다.</dd></div>
+        <div><dt>움직임</dt><dd>창 높이가 충분하면 스크롤에 맞춰 사례가 가로로 넘어갑니다. 동작 줄이기를 켜면 사례는 세로로 흐르고, 첫 화면의 별 입자는 정지하며, 앵커 스크롤은 즉시 이동합니다.</dd></div>
+      </dl>
+    </section>
+    <section aria-labelledby="use">
+      <h2 id="use">토큰 적용 예시</h2>
+      <pre><code>@import "./tokens.css";
+
+.case-title {
+  color: var(--st-text-on-paper);
+  font: var(--st-type-case);
+  letter-spacing: var(--st-track-case);
+}</code></pre>
+    </section>
+  </main>
+  <footer><span>로컬 빌드 · 1ce4af2 · macOS Chromium</span><nav aria-label="원본 파일">
+    <a href="../src/app/globals.css">전역 스타일</a>
+    <a href="../src/components/PlatformOverview.module.css">제품 미리보기</a>
+    <a href="../src/components/WorkflowPlate.module.css">사례 삽화</a>
+    <a href="../src/components/Logo.tsx">로고</a>
+  </nav></footer>
+</body>
+</html>
