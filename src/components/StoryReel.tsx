@@ -16,12 +16,13 @@ export default function StoryReel({audience}: {audience:Audience}) {
   const locale = useLocale();
   const ids = cases[audience];
   const personal = audience === 'personal';
+  const actionUrl = personal ? UPSERVE_SIGNUP_URL : UPSERVE_ENTERPRISE_URL;
   const header = useRef<HTMLElement>(null);
   const root = useRef<HTMLDivElement>(null);
   const book = useRef<HTMLDivElement>(null);
   const strip = useRef<HTMLDivElement>(null);
   const dialog = useRef<HTMLDialogElement>(null);
-  const [view, setView] = useState({index:0, step:0});
+  const [view, setView] = useState(() => ({index:0, steps:ids.map(() => 0)}));
   const [filmStep, setFilmStep] = useState<number | null>(null);
   const jump = useRef<(i:number, s:number) => void>(()=>{});
   const jumpTo = useCallback((i:number,s=0) => jump.current(i,s),[]);
@@ -41,7 +42,10 @@ export default function StoryReel({audience}: {audience:Audience}) {
     const show=(i:number,s:number)=>{
       const p=pages[i];
       p.dataset.step=String(s);
-      setView(old=>old.index===i && old.step===s ? old : {index:i,step:s});
+      // In the vertical layout, scrolling to another case must not hide a completed step.
+      setView(old=>old.index===i && old.steps[i]===s ? old : {
+        index:i, steps:old.steps.map((step, j)=>j===i?s:step)
+      });
       if(lastIndex!==i){
         for(let j=0;j<pages.length;j++)pages[j].inert=pinned && j!==i;
         lastIndex=i;
@@ -101,7 +105,9 @@ export default function StoryReel({audience}: {audience:Audience}) {
       }
       lastIndex=-1;schedule();
     }
+    let revealFrame = 0;
     function navigate(i:number,s:number, move=true){
+      cancelAnimationFrame(revealFrame);
       const n=stages(ids[i]);
       const phase=.015 + .97*s/(n-1);
       if(pinned){
@@ -110,6 +116,13 @@ export default function StoryReel({audience}: {audience:Audience}) {
       }else{
         paint(pages[i],s/(n-1),0);show(i,s);
         if(move)pages[i].scrollIntoView({behavior:'instant',block:'start'});
+        if (s === n - 1) {
+          revealFrame = requestAnimationFrame(() => {
+            const action = pages[i].querySelector<HTMLElement>('.spread-actions');
+            if (!pinned && action && action.getBoundingClientRect().bottom > innerHeight - 12)
+              action.scrollIntoView({behavior:'instant', block:'nearest'});
+          });
+        }
       }
     }
     jump.current=(i,s)=>navigate(i,s,pinned || pages[i].getBoundingClientRect().top<inset-1 || pages[i].getBoundingClientRect().top>innerHeight*.72);
@@ -147,6 +160,7 @@ export default function StoryReel({audience}: {audience:Audience}) {
     motion.addEventListener('change',measure);
     return ()=>{
       mounted=false;headerSize.disconnect();io.disconnect();pagesIO.disconnect();cancelAnimationFrame(frame);cancelAnimationFrame(alignFrame);
+      cancelAnimationFrame(revealFrame);
       window.removeEventListener('scroll',schedule);window.removeEventListener('resize',measure);
       window.removeEventListener('hashchange',hash);motion.removeEventListener('change',measure);
     };
@@ -172,14 +186,14 @@ export default function StoryReel({audience}: {audience:Audience}) {
     </header>
     <div className="shell workflow-intro">
       <p>{t('intro')}</p>
-      <a className="ink-link" href={personal?UPSERVE_SIGNUP_URL:UPSERVE_ENTERPRISE_URL}>{t('action')} ↗</a>
+      <a className="ink-link" href={actionUrl}>{t('action')} ↗</a>
     </div>
     <div ref={root} className="edition-run">
       <div ref={book} className="edition-pin">
         <div className="edition-window"><div ref={strip} className="edition-strip">
           {ids.map((id,i)=>{
             const steps:Step[]=t.raw('cards.'+id+'.steps');
-            const current=view.index===i?view.step:0;
+            const current=view.steps[i];
             return <section className="mag-spread" key={id} id={id} data-layout={i%2?'reverse':'forward'} aria-labelledby={id+'-title'}>
               <div className="spread-copy">
                 <p className="spread-topic">{t('cards.'+id+'.short')}</p>
@@ -195,16 +209,19 @@ export default function StoryReel({audience}: {audience:Audience}) {
                   ))}
                 </div>
                 <p id={id + '-step-detail'} className="spread-detail">{steps[current].detail}</p>
-                {id === 'item-master' &&
-                  <a className="ink-link" href="#supplier-quotes">{w('manufacturing.next')} ↓</a>}
-                {id === 'supplier-quotes' &&
-                  <a className="ink-link" href={UPSERVE_ENTERPRISE_URL}>{w('manufacturing.consult')} ↗</a>}
                 {id === 'video-edit' && <div className="spread-links">
                   <button type="button" onClick={() => openFilm(0)}>{w('seeScenes')} <span aria-hidden="true">↗</span></button>
                   <button type="button" onClick={() => openFilm(1)}>{w('seeEdit')} <span aria-hidden="true">↗</span></button>
                   <button type="button" onClick={() => openFilm(2)}>{w('seeCut')} <span aria-hidden="true">▷</span></button>
                   <a className="history-source" href="https://busan.mof.go.kr/ko/page.do?menuIdx=4485">{w('historySource')} ↗</a>
                 </div>}
+                <div className="spread-actions">
+                  {id === 'item-master' &&
+                    <a className="ink-link" href="#supplier-quotes">{w('manufacturing.next')} ↓</a>}
+                  <a className="action-button" href={actionUrl} inert={current !== steps.length - 1}>
+                    {t('cards.' + id + '.action')} <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
               </div>
               <div className="spread-art"><WorkflowPlate id={id} step={current}/></div>
             </section>;

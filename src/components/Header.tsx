@@ -13,13 +13,14 @@ export default function Header() {
 
   useEffect(() => {
     if (!open) return;
+    header.current?.querySelector<HTMLAnchorElement>('#main-nav a')?.focus({preventScroll:true});
     function closeOnEscape(event: KeyboardEvent) {
       if (event.key === 'Escape') {
         setOpen(false);
         toggle.current?.focus();
       }
     }
-    function closeOutside(event: PointerEvent) {
+    function closeOutside(event: Event) {
       if (!header.current?.contains(event.target as Node)) setOpen(false);
     }
     const desktop = window.matchMedia('(min-width: 800px)');
@@ -27,10 +28,12 @@ export default function Header() {
     desktop.addEventListener('change', close);
     document.addEventListener('keydown', closeOnEscape);
     document.addEventListener('pointerdown', closeOutside);
+    document.addEventListener('focusin', closeOutside);
     return () => {
       desktop.removeEventListener('change', close);
       document.removeEventListener('keydown', closeOnEscape);
       document.removeEventListener('pointerdown', closeOutside);
+      document.removeEventListener('focusin', closeOutside);
     };
   }, [open]);
 
@@ -38,7 +41,7 @@ export default function Header() {
     <div className="shell header-inner">
       <a href="#company" aria-label="StellaDev" onClick={() => setOpen(false)}><StellaLockup frame="#f4f4f2" prism="#aaa" /></a>
       <nav id="main-nav" className={open ? 'main-nav open' : 'main-nav'} aria-label={t('menu')}>
-        {(['vision','services','enterprise','contact'] as const).map(id =>
+        {(['vision','upserve','enterprise','polson','contact'] as const).map(id =>
           <a key={id} href={'#' + id} onClick={() => setOpen(false)}>{t(id)}</a>)}
       </nav>
       <div className="header-actions">

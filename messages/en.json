@@ -1,17 +1,18 @@
 {
   "Header": {
     "vision": "Company",
-    "services": "Services",
-    "enterprise": "Manufacturing & distribution",
+    "upserve": "UpServe",
+    "enterprise": "Enterprise",
+    "polson": "Polson",
     "contact": "Contact",
     "menu": "Navigation"
   },
   "Hero": {
     "title": "Give people time\nfor work that matters.",
-    "intro": "StellaDev connects the records your teams work with.\nOur AI agents plan material needs for manufacturers and prepare quotes for distributors.",
-    "explore": "Our story",
+    "intro": "Let UpServe create videos, check stock and prepare quotes.\nStellaDev builds and runs AI agents around the way you work.",
+    "consult": "Talk to sales",
     "contents": "Explore StellaDev",
-    "platform": "Explore our services"
+    "examples": "See examples"
   },
   "PolsonStory": {
     "label": "A software development tool by StellaDev",
@@ -54,6 +55,7 @@
           "title": "Video creation\nmade easy with AI",
           "caption": "“Make a black-and-white film of Busan Harbor in the 1980s. Show the quay, a container being unloaded and a ship leaving port.”",
           "short": "Video creation",
+          "action": "Sign up to create videos",
           "steps": [
             {
               "label": "Generate",
@@ -74,6 +76,7 @@
           "caption": "“Introduce today’s fig cream bun. When customers ask, let them know when they can buy one.”",
           "alt": "A branded product photograph in a social feed beside a direct message thread.",
           "short": "Brand inbox",
+          "action": "Sign up to manage inquiries",
           "steps": [
             {
               "label": "Publish",
@@ -90,6 +93,7 @@
           "caption": "“Write about storing coffee beans after opening, for people who brew at home.”",
           "alt": "Idea notes, a marked-up manuscript and a blog layout on an editorial desk.",
           "short": "Blog publishing",
+          "action": "Sign up to write a post",
           "steps": [
             {
               "label": "Topic",
@@ -106,6 +110,7 @@
           "caption": "“Compare these two sales sheets and show me which items changed.”",
           "alt": "Sales receipts, a calculator and a period-by-period bar chart on a printed report.",
           "short": "Sales reports",
+          "action": "Sign up to analyze sales",
           "steps": [
             {
               "label": "Sales log",
@@ -122,6 +127,7 @@
           "caption": "“Check the notices each week and email me what’s new.”",
           "alt": "A research database alongside an email digest of the findings.",
           "short": "Research digests",
+          "action": "Sign up for research updates",
           "steps": [
             {
               "label": "Previous entry",
@@ -145,6 +151,7 @@
           "title": "Three names,\none part?",
           "caption": "An order arrives for 500 pumps. The spreadsheet, ERP and supplier invoice each list the same part under a different name.",
           "short": "Item data & BOM",
+          "action": "Discuss item data and BOMs",
           "steps": [
             {
               "label": "Standardize",
@@ -160,6 +167,7 @@
           "title": "Enough stock\nfor 500 pumps?",
           "caption": "Assembly starts in four days. The BOM calls for 1,000 impellers, but some stock is already reserved.",
           "short": "Stock & orders",
+          "action": "Discuss inventory and purchasing",
           "steps": [
             {
               "label": "Inventory",
@@ -175,6 +183,7 @@
           "title": "From an incoming fax\nto an outgoing quote",
           "caption": "Follow line seven of the sample fax from Yeoul Marine Supply, down to the handwritten unit price.",
           "short": "ERP quotation",
+          "action": "Discuss quote automation",
           "steps": [
             {
               "label": "Receive fax",
@@ -199,6 +208,7 @@
           "caption": "Sales can trace which quoted item a returning customer has yet to order.",
           "alt": "An illustrative record map linking inquiries, items and quotes to a missing order and a follow-up opportunity.",
           "short": "Sales analysis",
+          "action": "Discuss sales analytics",
           "steps": [
             {
               "label": "Account records",
@@ -255,9 +265,8 @@
     "close": "Close",
     "historySource": "Source · Busan Regional Office of Oceans and Fisheries",
     "manufacturing": {
-      "consult": "Discuss manufacturing",
       "sample": "Sample order",
-      "next": "Check stock and orders",
+      "next": "See inventory",
       "sheets": {
         "master": {
           "title": "Item master",

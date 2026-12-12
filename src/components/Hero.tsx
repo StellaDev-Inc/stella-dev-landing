@@ -1,5 +1,6 @@
 import {useTranslations} from 'next-intl';
 import localFont from 'next/font/local';
+import {UPSERVE_ENTERPRISE_URL} from '@/lib/upserve';
 import OrbitalSky from './OrbitalSky';
 
 const headline = localFont({
@@ -20,8 +21,8 @@ export default function Hero() {
     <div className="opening-summary shell">
       <p className="opening-intro">{t('intro')}</p>
       <nav className="opening-links" aria-label={t('contents')}>
-        <a href="#vision">{t('explore')} <span aria-hidden="true">↓</span></a>
-        <a href="#services">{t('platform')} <span aria-hidden="true">↓</span></a>
+        <a className="action-button" href={UPSERVE_ENTERPRISE_URL}>{t('consult')} <span aria-hidden="true">↗</span></a>
+        <a className="opening-examples" href="#upserve">{t('examples')} <span aria-hidden="true">↓</span></a>
       </nav>
     </div>
   </section>;
