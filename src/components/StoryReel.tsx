@@ -4,7 +4,7 @@ import {useCallback, useEffect, useRef, useState} from 'react';
 import {useLocale, useTranslations} from 'next-intl';
 import {UPSERVE_ENTERPRISE_URL, UPSERVE_SIGNUP_URL} from '@/lib/upserve';
 import {caseStops, spreadPosition} from './workflowPlateMotion';
-import WorkflowPlate, {cases, stages, type Audience, type CaseId} from './WorkflowPlate';
+import WorkflowPlate, {cases, stages, stepNumber, type Audience, type CaseId} from './WorkflowPlate';
 import FilmDemo from './FilmDemo';
 
 const motionOK = '(prefers-reduced-motion: no-preference)';
@@ -113,7 +113,11 @@ export default function StoryReel({audience}: {audience:Audience}) {
       }
     }
     jump.current=(i,s)=>navigate(i,s,pinned || pages[i].getBoundingClientRect().top<inset-1 || pages[i].getBoundingClientRect().top>innerHeight*.72);
-    const hash=()=>{const i=ids.findIndex(id=>id===location.hash.slice(1));if(i>=0)navigate(i,0);};
+    const hash=()=>{
+      const target=location.hash === '#plc-quality' ? 'item-master' : location.hash.slice(1);
+      const i=ids.findIndex(id=>id===target);
+      if(i>=0)navigate(i,0);
+    };
     const io=new IntersectionObserver(([e])=>{inRange=e.isIntersecting;if(inRange)schedule();});
     io.observe(runway);
     const pagesIO=new IntersectionObserver(entries=>{
@@ -185,21 +189,30 @@ export default function StoryReel({audience}: {audience:Audience}) {
                   {steps.map((step, index) => (
                     <button key={step.label} type="button" aria-pressed={current === index}
                       aria-controls={id + '-step-detail'} onClick={() => jumpTo(i, index)}>
-                      <span className="step-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+                      <span className="step-number" aria-hidden="true">{stepNumber(id, index)}</span>
                       <span className="step-label">{step.label}</span>
                     </button>
                   ))}
                 </div>
                 <p id={id + '-step-detail'} className="spread-detail">{steps[current].detail}</p>
-                {id==='video-edit' && <div className="spread-links"><button onClick={()=>openFilm(1)}>{w('seeEdit')} <span aria-hidden="true">↗</span></button><button onClick={()=>openFilm(2)}>{w('seeCut')} <span aria-hidden="true">▷</span></button><a className="history-source" href="https://busan.mof.go.kr/ko/page.do?menuIdx=4485">{w('historySource')} ↗</a></div>}
+                {id === 'item-master' &&
+                  <a className="ink-link" href="#supplier-quotes">{w('manufacturing.next')} ↓</a>}
+                {id === 'supplier-quotes' &&
+                  <a className="ink-link" href={UPSERVE_ENTERPRISE_URL}>{w('manufacturing.consult')} ↗</a>}
+                {id === 'video-edit' && <div className="spread-links">
+                  <button type="button" onClick={() => openFilm(0)}>{w('seeScenes')} <span aria-hidden="true">↗</span></button>
+                  <button type="button" onClick={() => openFilm(1)}>{w('seeEdit')} <span aria-hidden="true">↗</span></button>
+                  <button type="button" onClick={() => openFilm(2)}>{w('seeCut')} <span aria-hidden="true">▷</span></button>
+                  <a className="history-source" href="https://busan.mof.go.kr/ko/page.do?menuIdx=4485">{w('historySource')} ↗</a>
+                </div>}
               </div>
-              <div className="spread-art"><WorkflowPlate id={id}/></div>
+              <div className="spread-art"><WorkflowPlate id={id} step={current}/></div>
             </section>;
           })}
         </div></div>
       </div>
     </div>
-    {personal && <dialog ref={dialog} className="edition-dialog" aria-label={w('seeEdit')} onClose={()=>setFilmStep(null)}
+    {personal && <dialog ref={dialog} className="edition-dialog" aria-label={t('cards.video-edit.short')} onClose={()=>setFilmStep(null)}
       onClick={e=>{if(e.target===dialog.current)dialog.current?.close();}}>
       {filmStep!==null && <div className="dialog-body">
         <div className="dialog-head"><div className="dialog-tabs">

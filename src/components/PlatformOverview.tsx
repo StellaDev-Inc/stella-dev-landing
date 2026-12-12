@@ -15,10 +15,9 @@ function BrowserBar({label}: {label: string}) {
 export default function PlatformOverview() {
   const t = useTranslations('PlatformOverview');
   const work = useTranslations('Work');
-  const capabilities: Description[] = t.raw('capabilities');
   const locale = useLocale();
-  const webScreen = `/assets/platform/team-web-${locale}.webp`;
-  const mobileScreen = `/assets/platform/team-mobile-${locale}.webp`;
+  const canvas = `/assets/platform/video-canvas-${locale}.webp`;
+  const capabilities: Description[] = t.raw('capabilities');
   const portals: Portal[] = t.raw('portals');
   const departments: Description[] = t.raw('departments');
 
@@ -33,7 +32,8 @@ export default function PlatformOverview() {
           <p>{work('intro')}</p>
           <nav aria-label={work('paths')}>
             <a href="#individuals">{t('personalLink')} ↓</a>
-            <a href="#enterprise">{t('enterpriseLink')} ↓</a>
+            <a href="#item-master">{t('enterpriseLink')} ↓</a>
+            <a href="#erp-quotation">{t('distributionLink')} ↓</a>
           </nav>
         </div>
       </div>
@@ -62,16 +62,10 @@ export default function PlatformOverview() {
             <h3 id="personal-path">{t('personalTitle')}</h3>
             <p className={styles.lede}>{t('personalIntro')}</p>
             <figure>
-              <div className={styles.devices}>
-                <a className={styles.webDevice} href={webScreen} target="_blank" rel="noreferrer" aria-label={t('openWeb')}>
-                  <BrowserBar label="upserve.app" />
-                  <Image unoptimized src={webScreen} width={1545} height={1005} alt={t('webAlt')} />
-                </a>
-                <a className={styles.phone} href={mobileScreen} target="_blank" rel="noreferrer" aria-label={t('openMobile')}>
-                  <Image unoptimized src={mobileScreen} width={660} height={1394} alt={t('mobileAlt')} />
-                </a>
-              </div>
-              <figcaption className={styles.caption}>{t('teamCaption')}</figcaption>
+              <a className={styles.studio} href={canvas} target="_blank" rel="noreferrer">
+                <Image unoptimized src={canvas} width={2456} height={1396} alt={t('canvasAlt')} />
+                <span>{t('openCanvas')} <span aria-hidden="true">↗</span></span>
+              </a>
             </figure>
           </section>
           <section id="enterprise-overview" className={styles.branch} aria-labelledby="enterprise-path">

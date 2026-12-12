@@ -63,12 +63,7 @@
 
 .lede { margin: 7px 0 18px; color: #cbcdc3; line-height: 1.55; }
 .branch { container-type: inline-size; }
-.devices {
-  position: relative;
-  width: 100%;
-  padding: 0 8% 8% 0;
-}
-.webDevice, .portal {
+.portal {
   display: block;
   overflow: hidden;
   background: #fbfafc;
@@ -92,18 +87,18 @@
 }
 .windowDots { display: flex; gap: 3px; flex: none; }
 .windowDots i { width: 5px; height: 5px; border-radius: 50%; background: #a8a1b3; }
-.webDevice img, .phone img { width: 100%; height: auto; display: block; }
-.phone {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  width: 29%;
-  border-radius: 15% / 7.1%;
-  overflow: hidden;
-  box-shadow: 0 5px 14px #10101070;
-  outline: 1px solid #888b85;
+.studio { display: block; cursor: zoom-in; }
+.studio:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+.studio img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.studio > span {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-size: .85rem;
 }
-.devices a:focus-visible { outline: 3px solid white; outline-offset: 3px; }
 .portalWindows {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -206,7 +201,7 @@
   .pathPicker input:focus-visible + span { outline: 2px solid white; outline-offset: 3px; }
   .branches { display: block; padding: 0; }
   .branches::before, .branches::after { display: none; }
-  .branches .branch { margin: 0; padding-top: 12px; border: 0; }
+  .branches .branch { margin: 0; padding-top: 12px; border: 0; scroll-margin-top: 64px; }
   .branch h3 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .diagram:has(.enterpriseChoice:checked) .branch:first-child,
   .diagram:not(:has(.enterpriseChoice:checked)) .branch:last-child { display: none; }

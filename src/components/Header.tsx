@@ -38,7 +38,7 @@ export default function Header() {
     <div className="shell header-inner">
       <a href="#company" aria-label="StellaDev" onClick={() => setOpen(false)}><StellaLockup frame="#f4f4f2" prism="#aaa" /></a>
       <nav id="main-nav" className={open ? 'main-nav open' : 'main-nav'} aria-label={t('menu')}>
-        {(['vision','services','contact'] as const).map(id =>
+        {(['vision','services','enterprise','contact'] as const).map(id =>
           <a key={id} href={'#' + id} onClick={() => setOpen(false)}>{t(id)}</a>)}
       </nav>
       <div className="header-actions">

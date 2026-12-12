@@ -21,12 +21,12 @@ const ogContent = {
   ko: {
     title: "스텔라데브",
     description: "주식회사 스텔라데브는 고객이 직접 처리해 온 반복 업무를 AI 에이전트로 자동화합니다. 고객의 일에 맞는 AI 에이전트 생태계를 구축해 사람은 더 가치 있는 일에 집중하고, 고객과 성장의 결실을 나누고자 합니다.",
-    productDescription: "UpServe는 개인과 기업이 필요한 업무를 에이전트에 맡기는 플랫폼입니다. 기업은 온톨로지로 업무 데이터를 연결해 비즈니스 인사이트와 매출 기회를 찾습니다.",
+    productDescription: "UpServe는 개인과 기업이 필요한 업무를 에이전트에 맡기는 플랫폼입니다. 제조사는 품목 데이터를 표준화하고 자재명세서(BOM)와 가용 재고로 발주량을 계산하며, 유통사는 견적 요청을 ERP와 대조해 회신 견적서를 작성합니다.",
   },
   en: {
     title: "StellaDev",
     description: "StellaDev builds AI agent ecosystems around the way its customers work. We automate repetitive tasks so people can focus on work that needs their judgment and creativity, and share in the growth that follows.",
-    productDescription: "UpServe helps individuals and enterprises delegate work to AI agents. Its enterprise ontology connects business data to surface insights and sales opportunities.",
+    productDescription: "UpServe helps individuals and enterprises delegate work to AI agents. Manufacturers standardize item data and compare bills of materials with available inventory to plan purchases. Distributors match quote requests with ERP records and prepare replies.",
   },
 };
 

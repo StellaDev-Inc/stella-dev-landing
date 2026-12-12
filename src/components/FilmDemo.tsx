@@ -5,6 +5,7 @@ import {useEffect, useRef, useState, useSyncExternalStore} from 'react';
 import {useTranslations} from 'next-intl';
 
 const folder = '/assets/workflows/busan-port';
+const finalFile = (locale: string) => folder + '/busan-harbor-' + (locale === 'en' ? 'en' : 'ko') + '.mp4';
 
 type PlayerProps = {
   file: string;
@@ -47,7 +48,7 @@ function Player({file, poster, label, active, preview, auto, mobileFile, mobileP
 
   return <div className="film-player">
     <video ref={ref} aria-label={label} controls muted={preview} playsInline
-      src={src} preload="none" poster={mobile && mobilePoster ? mobilePoster : poster} onLoadedData={() => setFailed(false)}
+      src={src} preload={preview ? 'none' : 'metadata'} poster={mobile && mobilePoster ? mobilePoster : poster} onLoadedData={() => setFailed(false)}
       onError={event => { if (event.currentTarget.error) setFailed(true); }} />
     {failed && <a className="film-fallback" href={src}>{t('openFile')} ↗</a>}
   </div>;
@@ -79,11 +80,11 @@ export default function FilmDemo({step, visible, reduced, locale}: {step: number
       <Player key={editor} file={editor + '.mp4'} mobileFile={editor + '-mobile.mp4'} mobilePoster={editor + '-mobile.webp'} poster={editor + '.webp'}
         label={t('editor')} active={visible} preview auto={!reduced} />
     </div> : <div className="film-result">
-      <Player key="final" file={folder + '/busan-harbor-' + (locale === 'en' ? 'en' : 'ko') + '.mp4'} poster={folder + '/scene-1.webp'}
+      <Player key="final" file={finalFile(locale)} poster={folder + '/scene-1.webp'}
         label={t('playFinal')} active={visible} preview={false} auto={false} />
     </div>}
     <div className="film-credit"><strong>{t.raw('captions')[step]}</strong>
       <span>{step === 2 ? '00:11' : step === 1 ? t('capture') : t('format')}</span></div>
-    <noscript><a href={folder + '/busan-harbor-' + (locale === 'en' ? 'en' : 'ko') + '.mp4'}>{t('playFinal')}</a></noscript>
+    <noscript><a href={finalFile(locale)}>{t('playFinal')}</a></noscript>
   </div>;
 }

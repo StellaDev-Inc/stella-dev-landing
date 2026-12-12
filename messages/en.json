@@ -2,12 +2,13 @@
   "Header": {
     "vision": "Company",
     "services": "Services",
+    "enterprise": "Manufacturing & distribution",
     "contact": "Contact",
     "menu": "Navigation"
   },
   "Hero": {
     "title": "Give people time\nfor work that matters.",
-    "intro": "StellaDev finds the work people have to repeat and puts AI agents on it.\nThat leaves more time for judgment and creativity.",
+    "intro": "StellaDev connects the records your teams work with.\nOur AI agents plan material needs for manufacturers and prepare quotes for distributors.",
     "explore": "Our story",
     "contents": "Explore StellaDev",
     "platform": "Explore our services"
@@ -41,30 +42,30 @@
   },
   "Work": {
     "platform": "Our platform",
-    "intro": "One platform powers personal AI agents and industry-specific business portals.",
+    "intro": "Tell an UpServe agent what you want to see in a video. Businesses use UpServe to connect item and customer records, manage inventory and prepare quotes.",
     "paths": "Explore use cases",
     "personal": {
       "label": "Individuals",
       "title": "Hand off your everyday work",
-      "intro": "Make a film, introduce a new product or compare two weeks of sales. Tell UpServe how you work and what you want back.",
+      "intro": "Describe the scenes you want and an AI agent creates the video. Ask it to shorten a shot or change the order of the scenes.",
       "action": "Start my first task",
       "cards": {
         "video-edit": {
-          "title": "Busan Harbor\nin the 1980s",
-          "caption": "“Let’s make a historically grounded introduction to Busan Harbor in the 1980s.”",
-          "short": "Video editing",
+          "title": "Video creation\nmade easy with AI",
+          "caption": "“Make a black-and-white film of Busan Harbor in the 1980s. Show the quay, a container being unloaded and a ship leaving port.”",
+          "short": "Video creation",
           "steps": [
             {
-              "label": "Generate clips",
-              "detail": "Reconstruct the quay, cargo lift and departure in three four-second shots. Jaseongdae opened in 1978 and was completed in 1982."
+              "label": "Generate",
+              "detail": "The AI agent creates three four-second clips showing the quay, a container being unloaded and a departing ship."
             },
             {
-              "label": "Trim the cut",
-              "detail": "“Trim the opening shot to three seconds.” The quay shot shortens and the cargo lift begins a beat earlier."
+              "label": "Edit in chat",
+              "detail": "“Trim the first shot to three seconds.” The agent cuts a second from the opening and joins the next two shots."
             },
             {
               "label": "Final cut",
-              "detail": "Play the three cuts as an eleven-second black-and-white reconstruction."
+              "detail": "Play the 11-second black-and-white film to see how the three shots fit together."
             }
           ]
         },
@@ -136,10 +137,40 @@
     },
     "enterprise": {
       "label": "Enterprise",
-      "title": "Hand off your company’s work",
-      "intro": "Every company has its own documents and review process. StellaDev works with your team to build and operate workflows around the systems you already use.",
+      "title": "Manufacturing and distribution",
+      "intro": "Manufacturers standardize item data and check the bill of materials (BOM) against inventory to decide what to order. Distributors match quote requests to price lists and prepare replies.",
       "action": "Discuss our workflow",
       "cards": {
+        "item-master": {
+          "title": "Three names,\none part?",
+          "caption": "An order arrives for 500 pumps. The spreadsheet, ERP and supplier invoice each list the same part under a different name.",
+          "short": "Item data & BOM",
+          "steps": [
+            {
+              "label": "Standardize",
+              "detail": "UpServe checks drawing numbers and specifications. Once the team confirms the match, all three names link to item IP-120."
+            },
+            {
+              "label": "Expand BOM",
+              "detail": "Each pump has one rotor assembly with two impellers. The bill of materials (BOM) shows that 500 pumps require 1,000 impellers."
+            }
+          ]
+        },
+        "supplier-quotes": {
+          "title": "Enough stock\nfor 500 pumps?",
+          "caption": "Assembly starts in four days. The BOM calls for 1,000 impellers, but some stock is already reserved.",
+          "short": "Stock & orders",
+          "steps": [
+            {
+              "label": "Inventory",
+              "detail": "Of 900 impellers on hand, 140 are reserved for another order. That leaves 760 available and a shortfall of 240."
+            },
+            {
+              "label": "Review order",
+              "detail": "UpServe compares lead times. Purchasing reviews an order for 240 impellers from supplier A, who can deliver a day before assembly."
+            }
+          ]
+        },
         "erp-quotation": {
           "title": "From an incoming fax\nto an outgoing quote",
           "caption": "Follow line seven of the sample fax from Yeoul Marine Supply, down to the handwritten unit price.",
@@ -163,22 +194,6 @@
             }
           ]
         },
-        "supplier-quotes": {
-          "title": "When the price\nisn’t in the ERP",
-          "caption": "The purchasing team asks suppliers for a price and a lead time, then compares their answers for the same item.",
-          "alt": "A buyer compares two supplier quotations and moves the selected sheet to a purchase-order tray.",
-          "short": "Purchasing",
-          "steps": [
-            {
-              "label": "Request pricing",
-              "detail": "Request a quote and keep track of which suppliers still need to reply."
-            },
-            {
-              "label": "Compare replies",
-              "detail": "Use the replies to quote the customer. Order from the supplier once the customer places an order."
-            }
-          ]
-        },
         "ontology-insight": {
           "title": "Three inquiries,\nstill no order",
           "caption": "Sales can trace which quoted item a returning customer has yet to order.",
@@ -192,22 +207,6 @@
             {
               "label": "Follow-up",
               "detail": "Identify the account and item so a salesperson can prepare a specific follow-up."
-            }
-          ]
-        },
-        "plc-quality": {
-          "title": "Same part,\ndifferent finish",
-          "caption": "A quality engineer looks at the machine conditions and inspection results for the lot where defects increased.",
-          "alt": "Two metal parts with different surface finishes under inspection, with operating trends in the background.",
-          "short": "Manufacturing quality",
-          "steps": [
-            {
-              "label": "Match lots",
-              "detail": "Align PLC temperature readings and surface inspections by production lot."
-            },
-            {
-              "label": "Investigate",
-              "detail": "Check the suspect interval, adjust the process and compare the next lot’s inspection results."
             }
           ]
         }
@@ -232,17 +231,9 @@
         "Last week · Application deadline pending",
         "This week’s email · Application deadline announced"
       ],
-      "supplier-quotes": [
-        "Purchasing log · Pricing requested from two suppliers",
-        "Sample lead times · Supplier A 3 days / Supplier B 5 days"
-      ],
       "ontology-insight": [
         "Sample account · 3 quote requests / 0 orders",
         "Sales review · An account to follow up with"
-      ],
-      "plc-quality": [
-        "Illustrative comparison · Operating temperature in lots A and B",
-        "Review · Surface defects during the temperature change"
       ]
     },
     "art": {
@@ -252,40 +243,66 @@
       "sales-report": "A mechanical calculator and sales tape",
       "research-digest": "A magnifier and research index cards",
       "erp-quotation": "Original Yeoul fax, green tape, ERP record and outgoing quotation",
-      "supplier-quotes": "A purchase stamp and two supplier slips",
+      "supplier-quotes": "Sample impeller inventory and supplier lead times",
       "ontology-insight": "A model of account relationships and linked inventory tags",
-      "plc-quality": "A metal impeller cutaway and an inspection lens"
+      "item-master": "Sample item records and pump bill of materials"
     },
     "faxOriginal": "Original fax",
     "quoteResult": "Outgoing quote",
-    "seeEdit": "Watch the editor",
-    "seeCut": "Play final film",
+    "seeScenes": "View clips",
+    "seeEdit": "View editor",
+    "seeCut": "Play film",
     "close": "Close",
-    "historySource": "Source · Busan Regional Office of Oceans and Fisheries"
+    "historySource": "Source · Busan Regional Office of Oceans and Fisheries",
+    "manufacturing": {
+      "consult": "Discuss manufacturing",
+      "sample": "Sample order",
+      "next": "Check stock and orders",
+      "sheets": {
+        "master": {
+          "title": "Item master",
+          "rows": [["Spreadsheet", "Impeller 120"], ["ERP", "IMP-120"], ["Invoice", "Impeller Ø120"]],
+          "result": ["Standard item", "IP-120 · Impeller"]
+        },
+        "bom": {
+          "title": "Bill of materials",
+          "rows": [["Pump P-200", "500 units"], ["Rotor assembly", "500 sets"], ["Impeller IP-120", "2 per set"]],
+          "result": ["Required", "1,000 units"]
+        },
+        "stock": {
+          "title": "Inventory · IP-120",
+          "rows": [["On hand", "900"], ["Reserved", "−140"], ["Available", "760"]],
+          "result": ["Shortfall", "1,000 − 760 = 240"]
+        },
+        "order": {
+          "title": "Lead times · IP-120",
+          "rows": [["Assembly", "In 4 days"], ["Supplier A", "In 3 days"], ["Supplier B", "In 5 days"]],
+          "result": ["Proposed order", "A · 240 units"]
+        }
+      }
+    }
   },
   "PlatformOverview": {
     "platform": "The shared UpServe platform",
     "capabilities": [
       {"name": "Document reader", "description": "Traces extracted values to their source."},
-      {"name": "Auto Ontology", "description": "Links records to each other and to business rules."},
+      {"name": "Auto Ontology", "description": "Links item aliases and maps parts to the products that use them."},
       {"name": "AI agent engine", "description": "Runs tools and delivers the results."}
     ],
     "personalTitle": "Personal tasks",
     "personalLink": "Personal examples",
-    "personalIntro": "Ask your team about last week’s sales and read the report on your phone.",
-    "webAlt": "The UpServe team workspace showing the sales analyst’s reply beside the completed task",
-    "mobileAlt": "The weekly sales report, its attachment and a follow-up request in the mobile app",
-    "openWeb": "Enlarge the weekly sales team’s web screen",
-    "openMobile": "Enlarge the weekly sales team’s mobile screen",
-    "teamCaption": "Weekly sales report · Example web and mobile app screens",
+    "personalIntro": "An AI agent turns your request into a script, selects the cast, locations and props, then generates the video scene by scene.",
+    "canvasAlt": "The Busan Harbor script connects to the cast, locations and props, then to three scenes and the finished video.",
+    "openCanvas": "Enlarge the UpServe video canvas",
     "enterpriseTitle": "Portals by industry",
-    "enterpriseLink": "Business examples",
-    "enterpriseIntro": "Each portal reflects the documents and review rules a company uses.",
+    "enterpriseLink": "Manufacturing",
+    "distributionLink": "Distribution",
+    "enterpriseIntro": "Manufacturers check the BOM against available stock. Distributors apply customer-specific prices to quotes.",
     "portals": [
       {
-        "industry": "Manufacturer", "task": "Compare supplier quotes",
-        "columns": ["Supplier", "Unit price", "Lead time"],
-        "rows": [["A", "₩1,200", "7 days"], ["B", "₩1,100", "12 days"]]
+        "industry": "Pump manufacturer", "task": "BOM and inventory",
+        "columns": ["Item", "Need", "Free", "Short"],
+        "rows": [["IP-120", "1,000", "760", "240"], ["SH-20", "500", "500", "0"]]
       },
       {
         "industry": "Ship provisioner", "task": "Prepare a customer quote",
@@ -298,13 +315,13 @@
         "rows": [["Standard room", "Rates match"], ["Family room", "Review difference"]]
       }
     ],
-    "note": "Example company portals with sample prices.",
-    "expand": "How can other departments use the same company data?",
-    "reuse": "Once a company links accounts to items and records its prices and review rules, other departments can use those same records.",
+    "note": "Sample workflows and figures for each industry.",
+    "expand": "How do teams share a single item code?",
+    "reuse": "The same item code, IP-120, links the engineering BOM, warehouse records and purchase orders.",
     "departments": [
-      {"name": "Sales", "description": "Apply account-specific prices to prepare quotes in the customer’s format."},
-      {"name": "Purchasing", "description": "Compare suppliers’ unit prices and lead times for the same item."},
-      {"name": "Management", "description": "Match quotes to orders and report sales by account."}
+      {"name": "Engineering", "description": "Check drawing numbers and specifications, then record the quantity of each part in the BOM."},
+      {"name": "Warehouse", "description": "Subtract reserved quantities to find the stock available for this production run."},
+      {"name": "Purchasing", "description": "Compare supplier lead times against the shortfall and assembly date."}
     ]
   },
   "Contact": {
